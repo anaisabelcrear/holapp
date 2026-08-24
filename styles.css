@@ -1,0 +1,53 @@
+body{
+    background-color: #2F3542;
+    margin: 0;
+    padding: 0;
+    font-family: "Afacad Flux", sans-serif;
+    background-image: url(images/fondo.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 200vh;
+    overflow: hidden;
+    position: absolute;
+   }
+
+
+h1{
+    color: #ffffff;
+    font-size: 48px;
+}
+
+
+
+h2{
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: 400;
+}
+
+
+.input-box.light {
+position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+
+.input-box.light input {
+  font-family: "Afacad Flux", sans-serif;
+  border-radius: 4px;
+  width: 300px;
+  height: 40px;
+  font-size: 16px;
+  border: none;
+  padding-left: 32px; /* Espacio para que el texto no monte el icono */
+  box-sizing: border-box; /* Asegura que los 300px incluyan el padding */
+}
+
+.input-box.light .icon {
+  position: absolute;
+  left: 10px;
+  color: #666;
+  pointer-events: none;
+  font-size: 14px;
+}
