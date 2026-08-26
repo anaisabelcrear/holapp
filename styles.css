@@ -110,3 +110,40 @@ p{
     line-height: 1.5;
 }
 
+
+.quick-access {
+  display: flex;
+  gap: 8px;
+}
+
+.action-card{
+  width: 70px;
+  height: 80px;
+  border-radius: 8px;
+  display: flex; 
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-family: "Afacad Flux", sans-serif;
+  font-size: 14px;
+}
+
+.card-rutas{
+  background-color: #E2F163;
+  color: #2F3542;
+}
+
+.card-horarios{
+  background-color: #7374FD;
+  color: #2F3542;
+}
+
+.card-paraderos{
+  background-color: #FEA8F4;
+  color: #2F3542;
+}
+
+.action-card .material-symbols-outlined{
+ font-size: 32px;
+  margin-bottom: 4px;
+}
