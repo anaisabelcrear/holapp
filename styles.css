@@ -5,8 +5,7 @@
 }
 
 body {
-   
-    font-family: 'Afacad Flux', sans-serif;
+       font-family: 'Afacad Flux', sans-serif;
 }
 
 header {
@@ -60,6 +59,12 @@ nav a{
     font-weight: medium;
 }
 
+.btn-iniciar:hover {
+    background-color: #FFD000;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
 .btn-crear {
     display: flex;
     align-items: center;
@@ -74,4 +79,11 @@ nav a{
     border-radius: 40px;
     text-decoration: none;
     font-weight: medium;
+}
+
+.btn-crear:hover {
+    background-color: white;
+    color: #2F3542;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(255, 255, 255, 0.2);
 }
