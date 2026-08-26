@@ -12,9 +12,20 @@ body{
    }
 
 
+   .dashboard-grid {
+  display: grid;
+  /* Define 3 columnas: la 1ra toma 1.2 partes del espacio, las otras 2 toman 1 parte cada una */
+  grid-template-columns: 1.2fr 1fr 1fr; 
+  gap: 24px; /* Espacio de separación entre las columnas */
+  max-width: 1100px;
+  margin-left: 120px;
+  align-items: start; /* Alinea el contenido arriba */
+}
+
 h1{
     color: #ffffff;
     font-size: 48px;
+    line-height: 1;
 }
 
 
@@ -44,6 +55,7 @@ position: relative;
   box-sizing: border-box; /* Asegura que los 300px incluyan el padding */
 }
 
+/*icono circulo*/
 .input-box.light .icon {
   position: absolute;
   left: 10px;
@@ -51,3 +63,50 @@ position: relative;
   pointer-events: none;
   font-size: 14px;
 }
+
+
+/*segundo input*/
+
+.input-wrapper {
+  position: relative;
+  display: inline-block;
+  width: 260px; /* Mismo ancho del input */
+  margin-top: 12px;
+}
+
+/* Tu CSS del input */
+.input-destination {
+  border: 1px solid #ffffff;
+  background: transparent;
+  color: #ffffff;
+  width: 100%; /* Toma todo el ancho del wrapper */
+  height: 40px;
+  font-size: 16px;
+  font-family: "Afacad Flux", sans-serif;
+  border-radius: 4px;
+  box-sizing: border-box;
+  padding-left: 36px; /* Espacio exacto para que el texto no toque el ícono */
+}
+
+/* Ícono posicionado de forma absoluta dentro del input */
+.icon-yellow {
+  position: absolute;
+  left: 8px; /* Distancia desde la izquierda */
+  top: 50%;
+  transform: translateY(-50%); /* Centrado vertical exacto */
+  color: #FEE400;
+  font-size: 20px;
+  pointer-events: none; /* Evita que el ícono interfiera al hacer clic en el input */
+}
+
+/* Color del placeholder */
+.input-destination::placeholder {
+  color: #ffffff;
+}
+
+p{
+    color: #ffffff;
+    font-size: 16px;
+    line-height: 1.5;
+}
+

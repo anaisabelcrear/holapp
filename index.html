@@ -7,29 +7,85 @@
     <link rel="stylesheet" href="styles.css">
     <link href="https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@100..1000&display=swap" rel="stylesheet">
     
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=circle" />
-
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,1,0" />
 
 
 </head>
 <body>
 
-   
-    <div class="container">
-        <h1>¡Di hola a una nueva forma de transportarse en Popayán!</h1>
-        <h2>¿A qué lugar quieres ir?</h2>
+ <div class="dashboard-grid">
 
-    </div class="search-group">
-        <div class="input-box light">
-            <span class="material-symbols-outlined icon">circle</span>
-            <input type="text" value="Usar mi ubicación actual">
+  <!-- COLUMNA 1: Búsqueda y Accesos -->
+  <div class="columna-busqueda">
+    <h1>¡Di hola a una nueva forma de transportarse en Popayán!</h1>
+    <h2>¿A qué lugar quieres ir?</h2>
+
+    <div class="search-group">
+      <!-- Input 1: Ubicación -->
+      <div class="input-box light">
+        <span class="material-symbols-outlined icon">circle</span>
+        <input type="text" value="Usar mi ubicación actual" readonly>
+      </div>
+
+      <!-- Input 2: Destino -->
+      <form class="input-destination-container">
+        <div class="input-wrapper">
+          <span class="material-symbols-outlined icon-yellow">location_on</span>
+          <input type="text" class="input-destination" placeholder="Indica el destino">
         </div>
+      </form>
     </div>
-    <div>
 
+    <!-- Accesos "Cerca de ti" -->
+    <p class="quick-access-title">Cerca de ti</p>
+    <div class="quick-access">
+      <div class="action-card card-rutas">
+        <span class="material-symbols-outlined">directions_bus</span>
+        <span>Rutas</span>
+      </div>
+      <div class="action-card card-horarios">
+        <span class="material-symbols-outlined">schedule</span>
+        <span>Horarios</span>
+      </div>
+      <div class="action-card card-paraderos">
+        <span class="material-symbols-outlined">star</span>
+        <span>Paraderos</span>
+      </div>
+    </div>
+  </div>
 
-   
+  <!-- COLUMNA 2: Tarjeta 1 -->
+  <div class="columna-tarjeta">
+    <div class="info-card">
+      <div class="card-content">
+        <span class="card-badge">Nuevos paraderos</span>
+        <a href="#" class="btn-arrow-top">
+          <span class="material-symbols-outlined">north_east</span>
+        </a>
+        <h3>Conoce cómo funcionará</h3>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt.</p>
+      </div>
+      <div class="card-image">
+        <img src="images/conductor.png" alt="Conductor">
+      </div>
+    </div>
+  </div>
 
+  <!-- COLUMNA 3: Tarjeta 2 -->
+  <div class="columna-tarjeta">
+    <div class="info-card">
+      <div class="card-content">
+        <span class="card-badge">Nueva plataforma</span>
+        <h3>Tu opinión cuenta escríbenos aquí</h3>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt.</p>
+      </div>
+      <div class="card-image">
+        <img src="images/persona.png" alt="Usuario movil">
+      </div>
+    </div>
+  </div>
+
+</div>
 
 </body>
 </html>
